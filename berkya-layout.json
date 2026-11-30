@@ -1,0 +1,57 @@
+{
+  "menu": [
+    "मुख्य बातमी",
+    "ताज्या बातम्या",
+    "विशेष बातम्या",
+    "लेख",
+    "ब्लॉग",
+    "फोटो",
+    "Video"
+  ],
+  "subcategories": [],
+  "breaking": [],
+  "featuredSlugs": [],
+  "homeColumns": [
+    {
+      "title": "मुख्य बातमी",
+      "category": "मुख्य बातमी"
+    },
+    {
+      "title": "लेख",
+      "category": "लेख"
+    },
+    {
+      "title": "ब्लॉग",
+      "category": "ब्लॉग"
+    }
+  ],
+  "tagline": "पत्रकारांच्या बातम्या देणारा पत्रकार",
+  "appearance": {
+    "themePreset": "classic",
+    "density": "normal",
+    "fontScale": 1,
+    "logoWidth": 320,
+    "logoPath": "assets/branding/logo-mx3cgf2m.png",
+    "columnItems": 5,
+    "tickerSeconds": 7,
+    "columnsTitle": "विभागवार बातम्या",
+    "showBreaking": true,
+    "showWeather": false,
+    "showColumns": false,
+    "showRelated": true,
+    "showCategorySections": true
+  },
+  "site": {
+    "title": "बेरक्या उर्फ नारद | पत्रकारांच्या बातम्या देणारा पत्रकार",
+    "description": "पत्रकारांच्या बातम्या देणारा पत्रकार",
+    "footerStatement": "पत्रकारांच्या बातम्या देणारा पत्रकार",
+    "footerLabel": "बेरक्या उर्फ नारद. सर्व हक्क राखीव.",
+    "social": {
+      "facebook": "https://www.facebook.com/बेरक्या-उर्फ-नारद-538629316291444/",
+      "instagram": "",
+      "youtube": "",
+      "x": ""
+    }
+  },
+  "sliderSpeedSeconds": 7
+}
