@@ -30,7 +30,7 @@
     "themePreset": "classic",
     "density": "normal",
     "fontScale": 1,
-    "logoWidth": 320,
+    "logoWidth": 300,
     "logoPath": "assets/branding/logo-mx3cgf2m.png",
     "columnItems": 5,
     "tickerSeconds": 7,
