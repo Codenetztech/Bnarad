@@ -90,7 +90,7 @@
   }
   function reset(){
     state.activeSlug='';
-    $('post-form').reset();$('slug').readOnly=false;$('also-latest').checked=true;
+    $('post-form').reset();$('slug').readOnly=false;$('also-latest').checked=false;
     $('title').value='';$('slug').value='';$('author').value='बेरक्या उर्फ नारद डेस्क';
     $('date').value=dateNow();$('minutes').value='3';$('post-status').value='published';
     $('featured').checked=false;$('source-url').value='';$('source').value='';
@@ -104,7 +104,7 @@
   function openPost(slug){
     const item=state.news.find(x=>x.slug===slug);
     if(!item)return message('बातमी सापडली नाही.','error');
-    state.activeSlug=slug;$('slug').readOnly=true;$('also-latest').checked=(item.categories||[]).includes('ताज्या बातम्या');
+    state.activeSlug=slug;$('slug').readOnly=true;$('also-latest').checked=false;
     $('title').value=item.title||'';
     $('slug').value=item.slug||'';
     categories(item.category||'ताज्या बातम्या');
@@ -229,7 +229,7 @@
       body,description:summary,date,readMinutes:Math.max(1,Math.min(30,Number($('minutes').value)||3)),
       tags:[...new Set($('tags').value.split(',').map(x=>x.trim()).filter(Boolean))].slice(0,15),
       source:$('source').value.trim(),sourceUrl:$('source-url').value.trim(),
-      featured:$('featured').checked,published:mode==='published',status:mode,
+      featured:$('category').value==='मुख्य बातमी',published:mode==='published',status:mode,
       image:window.DalalPro?.getCoverPath?.()||img,type:$('type').value||'बातमी',isSample:false,
       bodyHtml:window.DalalPro?.getRichHTML?.()||'',
       seoTitle:$('seo-title').value.trim().slice(0,150),seoDescription:$('seo-description').value.trim().slice(0,350),
@@ -240,7 +240,7 @@
     if(files.length>4)return message('बातमीतील जास्तीत जास्त ४ फोटो निवडा.','error');
     setBusy(true);message('बातमी जतन करत आहे…');
     try{
-      item.categories=[...new Set([item.category,...(old?.categories||[]).filter(c=>c!==old.category&&c!=='ताज्या बातम्या'),...($('also-latest').checked?['ताज्या बातम्या']:[]),...(item.featured?['मुख्य बातमी']:[])])];
+      item.categories=[item.category];
       if(mode==='draft'){
         const list=JSON.parse(localStorage.getItem('berkya-local-drafts-v1')||'[]');
         const nextDrafts=[item,...list.filter(p=>p.slug!==slug&&p.slug!==old?.slug)];

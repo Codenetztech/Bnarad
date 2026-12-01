@@ -90,7 +90,7 @@
  <aside class="card notes"><div class="panel-head"><h2>⚙️ प्रकाशन सेटिंग्ज</h2></div><div class="panel-body">
 <label class="field">बातमीची सध्याची स्थिती<select id="post-status" form="post-form"><option value="published">Published — प्रकाशित</option><option value="draft">Draft — मसुदा</option></select></label>
 <p class="aside-hint">मसुदे फक्त या ब्राउझरमध्ये जतन होतात; आधी प्रकाशित झालेली बातमी Draft केल्याने लाईव्ह बातमी हटत नाही.</p>
-<label class="checkbox-field"><input id="also-latest" type="checkbox" checked> ताज्या बातम्यांमध्येही दाखवा</label><label class="checkbox-field"><input id="featured" form="post-form" type="checkbox"> मुख्य बातमी (Featured)</label>
+<div hidden><input id="also-latest" type="checkbox" disabled><input id="featured" form="post-form" type="checkbox" disabled></div><p>बातमी फक्त निवडलेल्या कॅटेगरीमध्ये प्रकाशित होईल.</p>
 <label class="field">Tags / Keywords<input id="tags" form="post-form" placeholder="राजकारण, जनहित, मराठवाडा"><small>स्वल्पविरामाने वेगळे करा.</small></label>
 <label class="field">YouTube व्हिडिओ URL<input id="video" form="post-form" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
 <label class="field">बातमी URL (Slug) *<input id="slug" form="post-form" maxlength="100" minlength="3" required spellcheck="false" placeholder="news-short-title"><small>इंग्रजी लहान अक्षरे / अंक / hyphen. हा URL तुमच्या नियंत्रणात आहे.</small></label>
@@ -152,7 +152,7 @@
 
 <dialog id="preview-dialog" class="preview-dialog"><div class="dialog-head"><h2 id="preview-title"></h2><button class="btn mini" type="button" id="close-preview">✕</button></div><div id="preview-content"></div></dialog>
 <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js" defer></script>
-<script src="./berkya-adapter.js?v=4" defer></script>
-<script src="./admin.js?v=26" defer></script>
+<script src="./berkya-adapter.js?v=strict-category-20261201" defer></script>
+<script src="./admin.js?v=strict-category-20261201" defer></script>
 <script src="./admin-pro.js?v=25" defer></script>
 </body></html>
