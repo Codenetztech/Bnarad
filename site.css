@@ -10,3 +10,7 @@
 /* Editorial subtitle below the article headline. */
 .article .article-subheading{font-family:'Mukta',sans-serif;font-size:23px;font-weight:600;line-height:1.45;color:#444;margin:0 0 16px;padding:0;overflow-wrap:anywhere}
 @media(max-width:760px){.article .article-subheading{font-size:19px;line-height:1.45;margin-bottom:12px}}
+
+/* Stable masthead: reserve the logo box before the image and settings load. */
+.brand{min-width:0}.brand>a{display:block}.brand img{width:min(var(--berkya-logo-width,320px),80vw);height:auto;aspect-ratio:640/321;object-fit:contain;display:block;margin:0 auto}.topbar .wrap span:last-child{font-weight:700;text-align:right}.brand .tag{display:none}
+@media(max-width:760px){.brand img{width:min(var(--berkya-logo-width,320px),245px,84vw)}.topbar .wrap{gap:8px;flex-wrap:wrap}.topbar .wrap span:last-child{display:block;text-align:right;font-size:12px}}

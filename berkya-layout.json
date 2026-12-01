@@ -31,7 +31,7 @@
     "density": "normal",
     "fontScale": 1,
     "logoWidth": 320,
-    "logoPath": "assets/branding/logo-mx3cgf2m.png",
+    "logoPath": "",
     "columnItems": 5,
     "tickerSeconds": 7,
     "columnsTitle": "विभागवार बातम्या",
@@ -42,9 +42,9 @@
     "showCategorySections": true
   },
   "site": {
-    "title": "बेरक्या उर्फ नारद | पत्रकारांच्या बातम्या देणारा पत्रकार",
-    "description": "पत्रकारांच्या बातम्या देणारा पत्रकार",
-    "footerStatement": "पत्रकारांच्या बातम्या देणारा पत्रकार",
+    "title": "बेरक्या उर्फ नारद | बातमी मीडियाची... नजर बेरक्याची!",
+    "description": "बातमी मीडियाची... नजर बेरक्याची!",
+    "footerStatement": "बातमी मीडियाची... नजर बेरक्याची!",
     "footerLabel": "बेरक्या उर्फ नारद. सर्व हक्क राखीव.",
     "social": {
       "facebook": "https://www.facebook.com/बेरक्या-उर्फ-नारद-538629316291444/",
